@@ -10,6 +10,7 @@ const IMAGES: Record<string, string> = {
   aboutselphy: "/projects/aboutselphy.jpg",
   auth: "/projects/auth.jpg",
   social: "/projects/social.jpg",
+  plunderclips: "/projects/plunderclips.jpg",
 };
 
 export type PublicProject = {

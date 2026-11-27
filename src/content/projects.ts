@@ -39,7 +39,8 @@ export const projects: Project[] = [
   },
   {
     id: "plunderclips",
-    status: "rebuilding",
+    status: "live",
     stack: ["Next.js 15", "Prisma", "MariaDB", "Docker", "GitHub Actions"],
+    url: "https://plunderclips.com",
   },
 ];
