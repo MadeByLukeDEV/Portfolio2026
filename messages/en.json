@@ -65,8 +65,8 @@
       },
       "plunderclips": {
         "name": "PlunderClips",
-        "tagline": "Community platform for Twitch clips",
-        "body": "Built with OAuth 2.0, EventSub webhooks and moderation tools, deployed with Docker through GitHub Actions. Currently being rebuilt."
+        "tagline": "Sea of Thieves clips from streamers",
+        "body": "A community site for Sea of Thieves clips. Anyone can drop a Twitch, YouTube or Kick link without an account, and the best clips make the weekly picks. Built with OAuth 2.0, EventSub webhooks and moderation tools, deployed with Docker through GitHub Actions."
       }
     },
     "online": "Online",

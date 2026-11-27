@@ -65,8 +65,8 @@
       },
       "plunderclips": {
         "name": "PlunderClips",
-        "tagline": "Community-Plattform für Twitch-Clips",
-        "body": "Mit OAuth 2.0, EventSub-Webhooks und Moderationstools, per Docker und GitHub Actions deployt. Wird derzeit neu aufgebaut."
+        "tagline": "Sea-of-Thieves-Clips von Streamern",
+        "body": "Eine Community-Seite für Sea-of-Thieves-Clips. Ohne Konto kann man einen Link von Twitch, YouTube oder Kick einreichen, die besten Clips kommen in die Auswahl der Woche. Mit OAuth 2.0, EventSub-Webhooks und Moderationstools, per Docker und GitHub Actions deployt."
       }
     },
     "online": "Online",
