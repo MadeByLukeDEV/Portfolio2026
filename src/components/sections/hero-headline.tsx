@@ -11,7 +11,7 @@ export function HeroHeadline({ text }: { text: string }) {
             style={{ animationDelay: `${150 + i * 70}ms` }}
           >
             {word}
-            {i < words.length - 1 ? " " : ""}
+            {i < words.length - 1 ? "\u00A0" : ""}
           </span>
         </span>
       ))}
