@@ -1,5 +1,6 @@
 import type { NextConfig } from "next";
 import createNextIntlPlugin from "next-intl/plugin";
+import { site } from "./src/lib/site";
 
 const withNextIntl = createNextIntlPlugin();
 
@@ -23,6 +24,17 @@ const nextConfig: NextConfig = {
   poweredByHeader: false,
   // Lets a second dev server run beside the main one (NEXT_DIST_DIR=.next-preview).
   distDir: process.env.NEXT_DIST_DIR ?? ".next",
+  // One address for search engines: www answers with a permanent redirect to the bare domain.
+  async redirects() {
+    return [
+      {
+        source: "/:path*",
+        has: [{ type: "host", value: `www.${site.domain}` }],
+        destination: `https://${site.domain}/:path*`,
+        permanent: true,
+      },
+    ];
+  },
   async headers() {
     return [{ source: "/:path*", headers: securityHeaders }];
   },

@@ -27,7 +27,7 @@ Connection string: `mysql://luke:<password>@<host>:3306/madebyluke` (URL-encode 
 2. Build type: **Dockerfile**, Dockerfile path `./Dockerfile`, context `.`.
 3. Enable auto deploy so every push to `main` redeploys.
 4. Environment: copy `.env.production.example` and fill in every value (see the table below).
-5. Domain: `madebyluke.dev`, container port `3000`, HTTPS with Let's Encrypt. Add `www.madebyluke.dev` as a second domain that redirects if you want it.
+5. Domain: `madebyluke.dev`, container port `3000`, HTTPS with Let's Encrypt. Add `www.madebyluke.dev` as a second domain with the same port and HTTPS; the app redirects it permanently to `madebyluke.dev` (see `next.config.ts`).
 6. Deploy.
 
 DNS: point an `A` record for `madebyluke.dev` (and `www`) at the Dokploy server.
